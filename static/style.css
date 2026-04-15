@@ -1,0 +1,41 @@
+body{
+    background: url("https://images.unsplash.com/photo-1707305637615-bc1a1328d584?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHBpbmt8ZW58MHx8MHx8fDA%3D")center/cover;
+    height: 100vh;
+    display: flex;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+form{
+    background-color:black;
+    width: 350px;
+    border-radius: 10px;
+    padding: 40px;
+    justify-content: center;
+}
+
+h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: pink;
+    font-size: 26px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+
+
+input,button{
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    border: none;
+    font-size: 16px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+
+button{
+    background-color: rgb(253, 160, 196);
+}
